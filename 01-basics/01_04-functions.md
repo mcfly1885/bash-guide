@@ -48,7 +48,7 @@ sayHello #output: "hello"
 ```
 ## Parameters
 
-A function can also gets **parameters**:
+A function can also get **parameters**:
 ```bash
 function sayHello(){
     echo "hello $1"  #$1 represents the first parameter given
